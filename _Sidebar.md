@@ -4,7 +4,7 @@
 
 **Informació rellevant**
 
-* [Equip](https://github.com/paucampana/pisosScrapper/wiki/Equip)
+* [Equip](https://github.com/edgrz/TCVD_PRAC2/wiki/Equip)
 * [Execució](https://github.com/paucampana/pisosScrapper/wiki/Com-executar-el-projecte%3F)
 * [Tecnologies](https://github.com/paucampana/pisosScrapper/wiki/Tecnologies-emprades)
 * [Fitxers](https://github.com/paucampana/pisosScrapper/wiki/Arxius)
