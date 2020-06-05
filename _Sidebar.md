@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/paucampana/pisosScrapper/wiki/)
+* [Home](https://github.com/edgrz/TCVD_PRAC2/wiki/)
 
 **Informació rellevant**
 
