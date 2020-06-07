@@ -6,4 +6,4 @@ Hem organitzat el contingut de la documentació de la següent manera:
 
 * [Membres de l'equip](https://github.com/edgrz/TCVD_PRAC2/wiki/Equip)
 * [Fitxers del projecte](https://github.com/edgrz/TCVD_PRAC2/wiki/Arxius)
-* [Respostes PRAC2](https://github.com/edgrz/TCVD_PRAC2/wiki/Respostes-PRACTICA-2)
+* [Respostes PRAC2](https://github.com/edgrz/TCVD_PRAC2/blob/master/prac2.pdf)
