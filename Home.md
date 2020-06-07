@@ -5,10 +5,5 @@ En aquesta pràctica s’elabora un cas pràctic orientat a aprendre a identific
 Hem organitzat el contingut de la documentació de la següent manera:
 
 * [Membres de l'equip](https://github.com/edgrz/TCVD_PRAC2/wiki/Equip)
-* [Com executar el projecte](https://github.com/edgrz/TCVD_PRAC2/wiki/Com-executar-el-projecte%3F)
-* [Tecnologies utilitzads](https://github.com/edgrz/TCVD_PRAC2/wiki/Tecnologies-emprades)
 * [Fitxers del projecte](https://github.com/edgrz/TCVD_PRAC2/wiki/Arxius)
-* [Lògica de negoci](https://github.com/edgrz/TCVD_PRAC2/wiki/L%C3%B2gica-de-negoci)
-* [Respostes PRAC1](https://github.com/edgrz/TCVD_PRAC2/wiki/Respostes-PRACTICA-1)
-* [DOI](https://github.com/edgrz/TCVD_PRAC2/wiki/DOI)
-* [Recursos](https://github.com/edgrz/TCVD_PRAC2/wiki/Recursos)
+* [Respostes PRAC2](https://github.com/edgrz/TCVD_PRAC2/wiki/Respostes-PRACTICA-1)
